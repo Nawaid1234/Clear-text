@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ClearText AI Humanizer</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+</head>
+<body>
+  <header class="main-header">
+    <div class="brand">CLEAR<span>TEXT</span></div>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#app">App</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+  <main>
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="centered">
+        <h1 class="hero-title">AI HUMANIZER</h1>
+        <p class="hero-tagline">Minimal, polished, & naturally you.<br>Transform your words—instantly.</p>
+      </div>
+      <span class="bg-glow"></span>
+    </section>
+    <!-- About -->
+    <section class="dark-panel" id="about">
+      <div class="section-title">WHAT IS IT?</div>
+      <p>
+        ClearText Humanizer is an advanced tool that harnesses live AI-powered dictionary data to turn robotic language into flowing, truly human-style communication. Like Grammarly, but focused on naturalness—not just correction!
+      </p>
+    </section>
+    <!-- App -->
+    <section class="dark-panel feature-panel" id="app">
+      <div class="section-title">TRY IT NOW</div>
+      <textarea id="input" rows="5" placeholder="Paste or write your text here..."></textarea>
+      <button id="processBtn">Humanize My Text</button>
+      <div id="output-container" tabindex="0" class="output-box"></div>
+    </section>
+    <!-- How It Works -->
+    <section class="dark-panel">
+      <div class="section-title">HOW IT WORKS</div>
+      <ol>
+        <li>Enter or paste your text.</li>
+        <li>The app calls a live dictionary for smart synonyms—like a human editor.</li>
+        <li>Your content comes back natural, flowing, and easy to read.</li>
+      </ol>
+    </section>
+    <!-- Contact -->
+    <section class="dark-panel contact-panel" id="contact">
+      <div>
+        <div class="section-title">CONTACT</div>
+        <div class="contact-info">
+          <div>
+            <strong>Email:</strong><br>
+            info@cleartext.ai
+          </div>
+          <div>
+            <strong>Social:</strong><br>
+            <span class="socicon">F</span>
+            <span class="socicon">T</span>
+            <span class="socicon">I</span>
+          </div>
+        </div>
+      </div>
+      <form class="contact-form" autocomplete="off">
+        <div class="form-title">GET IN TOUCH</div>
+        <input type="text" placeholder="Your Name" required />
+        <input type="email" placeholder="Your Email" required />
+        <textarea rows="3" placeholder="Message" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+  </main>
+  <footer>
+    © 2025 ClearText AI Humanizer | Inspired by Minimal Web Design
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
